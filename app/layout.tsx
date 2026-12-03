@@ -33,6 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="module"
           src="https://static.cloudflareinsights.com/beacon.min.js"
           strategy="afterInteractive"
+          crossOrigin="anonymous"
           data-cf-beacon='{"token": "5ad58cb1ae224f3fb66b9aeecec681fd"}'
         />
       </body>
